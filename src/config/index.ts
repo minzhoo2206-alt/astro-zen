@@ -1,23 +1,20 @@
+
 import type { SiteConfig, SiteContent } from "../types";
 
 export const SITE_CONFIG: SiteConfig = {
-  title: "Alejandro Múnez — Mobile & Web Developer",
+  title: "Alejandro Múnez — Lập trình viên Mobile & Web",
   author: "Alejandro Múnez Cuntez",
   description:
-    "Software Engineer based in San Francisco, USA. I specialize in UI design, web and mobile application development and maintenance.",
-  lang: "en",
-  siteLogo: "/alejandro-small.jpg",
+    "Kỹ sư phần mềm tại San Francisco, Hoa Kỳ. Chuyên thiết kế giao diện UI, phát triển và bảo trì các ứng dụng web và di động.",
+  lang: "vi",
+  siteLogo: "/public/Vertical_portrait,_1080x1920._Keep_the_202606031957.jpeg",
   navLinks: [
-    { text: "Experience", href: "#experience" },
-    { text: "Projects", href: "#projects" },
-    { text: "About", href: "#about" },
+    { text: "Kinh nghiệm", href: "#experience" },
+    { text: "Dự án", href: "#projects" },
+    { text: "Giới thiệu", href: "#about" },
   ],
   socialLinks: [
-    { text: "Twitter", href: "https://github.com/immois/astro-zen" },
-    { text: "LinkedIn", href: "https://github.com/immois/astro-zen" },
-    { text: "Github", href: "https://github.com/immois/astro-zen" },
-    { text: "Youtube", href: "https://github.com/immois/astro-zen" },
-    { text: "Dribbble", href: "https://github.com/immois/astro-zen" },
+    { text: "Facebook", href: "https://www.facebook.com/share/14xre4rsePy/" },
   ],
   socialImage: "/zen-og.png",
   canonicalURL: "https://astro-zen.vercel.app",
@@ -25,71 +22,82 @@ export const SITE_CONFIG: SiteConfig = {
 
 export const SITE_CONTENT: SiteContent = {
   hero: {
-    name: "Alejandro Múnez",
-    specialty: "Mobile & Web Developer",
+    name: "Lê Minh",
+    specialty: "Lập trình viên Web",
     summary:
-      "Developer based in San Francisco, USA. I specialize in UI design, web and mobile application development and maintenance.",
-    email: "example@email.com",
+      "Sinh viên lập trình viên tại FPT Polytechnic. Chuyên thiết kế giao diện UI, phát triển và bảo trì các ứng dụng web và di động.",
+    email: "minzhoo2206@gmail.com",
   },
+
   experience: [
     {
-      company: "Zalmart",
-      position: "Lead Android Developer",
-      startDate: "May 2018",
-      endDate: "Sept 2020",
+      company: "FPT Polytechnic",
+      position: "Developer",
+      startDate: "30/09/2026",
+      endDate: "31/10/2026",
       summary: [
-        "Implemented advanced memory management and code optimization techniques, resulting in a reduction in application load time by 40% and a decrease in crashes by 25%. This significantly improved user experience and increased user retention by 20%.",
-        "I led a team of developers in building and integrating new features using Jetpack Android components such as LiveData and ViewModel. This enabled us to build scalable and maintainable applications, reducing the crash rate by 20% and speeding up the time to delivery of new features by 15%.",
-        "Integrated Google Pay for in-app purchases, resulting in a 35% increase in mobile transaction revenue. Additionally, implemented Firebase Analytics to gain insights into user behavior, enabling data-driven optimizations and a 30% increase in user retention.",
+        "Thiết kế website bán hàng tích hợp json-server và localstorage"
       ],
     },
+
     {
       company: "Bankit",
-      position: "Mobile Developer",
-      startDate: "Feb 2017",
-      endDate: "May 2018",
+      position: "Lập trình viên ứng dụng di động",
+      startDate: "Tháng 2/2017",
+      endDate: "Tháng 5/2018",
       summary: [
-        "I designed and developed a mobile application using Flutter, allowing it to be deployed on both Android and iOS with a single codebase. This reduced development time by 50% and maintenance costs by 30%, facilitating a consistent user experience on both platforms.",
-        "I integrated biometric authentication and data encryption, significantly improving the security of user data. This implementation resulted in a 40% increase in user trust and a 25% reduction in unauthorized access attempts.",
+        "Thiết kế và phát triển ứng dụng di động bằng Flutter, cho phép triển khai trên cả Android và iOS với một mã nguồn duy nhất. Giải pháp giúp giảm 50% thời gian phát triển và 30% chi phí bảo trì, đồng thời đảm bảo trải nghiệm nhất quán trên cả hai nền tảng.",
+
+        "Tích hợp công nghệ xác thực sinh trắc học và mã hóa dữ liệu, nâng cao khả năng bảo mật thông tin người dùng. Việc triển khai giúp tăng 40% mức độ tin tưởng của người dùng và giảm 25% số lần truy cập trái phép.",
       ],
     },
+
     {
       company: "Driveer",
-      position: "Frontend Developer",
-      startDate: "Jun 2015",
-      endDate: "Oct 2016",
+      position: "Lập trình viên Frontend",
+      startDate: "Tháng 6/2015",
+      endDate: "Tháng 10/2016",
       summary:
-        "Developed and integrated a real-time vehicle tracking system using WebSockets, improving accuracy and data update in the application. This functionality increased user satisfaction by 30% and reduced customer service inquiries by 25%.",
+        "Phát triển và tích hợp hệ thống theo dõi phương tiện theo thời gian thực bằng WebSocket, cải thiện độ chính xác và tốc độ cập nhật dữ liệu trên ứng dụng. Tính năng này giúp tăng 30% mức độ hài lòng của người dùng và giảm 25% số lượng yêu cầu hỗ trợ khách hàng.",
     },
   ],
+
   projects: [
     {
       name: "Spotifu Music",
-      summary: "A music streaming app that emulates Spotify's core features.",
+      summary:
+        "Ứng dụng nghe nhạc trực tuyến với các tính năng cơ bản tương tự Spotify.",
       linkPreview: "/",
       linkSource: "https://github.com/immois/astro-zen",
       image: "/spotifu.png",
     },
+
     {
       name: "Shopp App",
-      summary: "An e-commerce platform that replicates Shopify's key features.",
+      summary:
+        "Nền tảng thương mại điện tử với các chức năng mua sắm tương tự Shopify.",
       linkPreview: "/",
       linkSource: "https://github.com/immois/astro-zen",
       image: "/shopify-clon.png",
     },
+
     {
       name: "ClonTagram",
-      summary: "A social network that replicates the features of Instagram",
+      summary:
+        "Mạng xã hội chia sẻ hình ảnh với các tính năng tương tự Instagram.",
       linkPreview: "/",
       linkSource: "https://github.com/immois/astro-zen",
       image: "/clone-ig.png",
     },
   ],
+
   about: {
     description: `
-      Hi, I’m Alejandro Múnez, a passionate Mobile and Web Developer with a knack for crafting seamless digital experiences. With a strong background in both Android and iOS development, as well as front-end web technologies, I thrive in the intersection where creativity meets technology.
+      Xin chào! Tôi là Alejandro Múnez, một lập trình viên Mobile và Web với niềm đam mê xây dựng những trải nghiệm kỹ thuật số hiện đại và thân thiện với người dùng.
 
-      Over the years, I’ve honed my skills in building robust, user-friendly applications that not only meet the needs of users but also push the boundaries of what’s possible. My projects range from innovative mobile applications to responsive web designs, all with a focus on performance, security, and scalability.
+      Với nền tảng kiến thức về phát triển ứng dụng Android, iOS và các công nghệ Frontend Web, tôi luôn yêu thích việc kết hợp tư duy sáng tạo với công nghệ để tạo ra những sản phẩm có giá trị.
+
+      Trong quá trình làm việc, tôi đã tích lũy kinh nghiệm xây dựng các ứng dụng ổn định, dễ sử dụng và đáp ứng tốt nhu cầu thực tế. Các dự án của tôi trải dài từ ứng dụng di động đến website có giao diện tương thích với nhiều thiết bị, luôn chú trọng đến hiệu suất, tính bảo mật và khả năng mở rộng.
     `,
     image: "/alejandro-big.jpg",
   },
