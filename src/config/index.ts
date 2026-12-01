@@ -2,7 +2,7 @@
 import type { SiteConfig, SiteContent } from "../types";
 
 export const SITE_CONFIG: SiteConfig = {
-  title: "Alejandro Múnez — Lập trình viên Mobile & Web",
+  title: "Lê Minh — Lập trình viên Web",
   author: "Alejandro Múnez Cuntez",
   description:
     "Kỹ sư phần mềm tại San Francisco, Hoa Kỳ. Chuyên thiết kế giao diện UI, phát triển và bảo trì các ứng dụng web và di động.",
